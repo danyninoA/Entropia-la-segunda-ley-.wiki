@@ -1,5 +1,8 @@
 # [Pequeña introducción al tema] 
 La definición de entropía ha cambiado demasiado desde su descubrimiento por tatatatat y ha sido de gran utilidad para la explicación o definición de la segunda ley de la termodinámica.
+(Sofia)
+La entropía es un concepto fundamental en la física y la termodinámica que describe el grado de desorden o dispersión de la energía en un sistema. Desde su introducción en el siglo XIX, la idea de entropía ha evolucionado y se ha extendido a otras áreas del conocimiento, como la teoría de la información, la química, la estadística e incluso la computación.
+
 # Definiciones de Entropía
 ## Definición histórica
 - Definición

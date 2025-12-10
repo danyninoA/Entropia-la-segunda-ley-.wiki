@@ -1,1 +1,0 @@
-La dispersión  o distribución de energía

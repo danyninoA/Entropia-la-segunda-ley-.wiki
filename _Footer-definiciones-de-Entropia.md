@@ -1,1 +1,0 @@
-Desde [fecha] se dio el descubrimiento de la entropia y esto conllevo a muchas cosas

@@ -1,0 +1,1 @@
+dispersion y distribución

@@ -16,12 +16,26 @@ Palabras clave: segunda ley, espontaneidad, energía, evolución
 dispersión o distribución de energía
 - Ejemplos de aplicación 
 ## Definición estadística
-La comprensión de la entropía se puede tomar desde la termodinámica estadística, ya que esta la interpreta desde la relación que hay entre los estados que se pueden observar (macroestados) y las configuraciones internas (microestados). Esta relación consiste en que el macroestado es un estado de equilibrio macroscopico el cual puede ser observado, mientras que el microestado son aquellos estados moleculares microscopicos que son compatible con el macroestado. Por lo que a cada estado de equilibrio macroscópico corresponde un gran número de microestados Esta hipotesis, planteada por Boltzmann, se convierte en una medida de cuántos microestados existen para un macroestado determinado, esto porque la entropía de un sistema en un macroestado se relaciona con el número total de posibles microestados relevantes del sistema
-boltzmann
-Donde W significa 'probabilidad' o multiplicidad.
-La clave de la entropía es que el sistema siempre tenderá al estado que tenga la mayor cantidad de microestados posibles, lo que es sinónimo de desorden. Segun (_), en el libro (, pg) Un aumento en el desorden termodinámico o desorden molecular, aumenta la entropía, ya que siempre es una forma de que el sistema se mueva a su estado más probable. Es por esto que la entropía es la medida del desorden o la aleatoriedad molecular, por lo tanto la entropía no es solo un concepto abstracto, sino una propiedad termodinámica que cuantifica la probabilidad de que un macroestado exista en función de las innumerables configuraciones moleculares (microestados) que lo componen.
+- Definición
 
-Ejemplos de aplicación Esto es util para la ingeniería de máquinas térmicas, en el diseño y análisis de motores, turbinas y centrales elécticas, ya que las máquinas térmicas convierten la energía térmica (calor) en trabajo útil y el aumento de la entropía durante el proceso representa la porción de la energía suministrada que se convierte en desorden (calor de desecho) y no puede convertirse en trabajo (energía utilizable), por lo que siempre se busca minimizar la entropía para maximizar su eficiencia. En cuanto a la expansión de gases, el gas se expande porque la configuración molecular (microestado) de que las moléculas estén distribuidas por todo el volumen disponible tiene una multiplicidad (W) inmensamente mayor que la configuración confinada. El proceso es impulsado por la pura probabilidad, ya que el estado de desorden maximizado es el estado más probable.
+La comprensión de la entropía se puede tomar desde la termodinámica estadística, ya que esta la interpreta desde la relación que hay entre los estados que se pueden observar (macroestados) y las configuraciones internas (microestados). Esta relación consiste en que el macroestado es un estado de equilibrio macroscopico el cual puede ser observado, mientras que el microestado son aquellos estados moleculares microscopicos que son compatible con el macroestado. Por lo que a cada estado de equilibrio macroscópico corresponde un gran número de microestados.
+Esta hipotesis, dada por Boltzmann se convierte en una medida de cuántos microestados existen para un macroestado determinado debido a que un sistema en un macroestado que se relaciona con el número total de posibles microestados relevantes del sistema, esto se puede ver con la formula:
+ 
+<img width="275" height="183" alt="boltzmann" src="https://github.com/user-attachments/assets/4a6ccde7-d298-4dab-a5d4-8df6e9414cf6" />
+
+Donde:
+KB es constante de Boltzmann
+ln es Logaritmo natural 
+W significa probabilidad o multiplicidad
+
+
+En la entropía el sistema siempre tenderá al estado que tenga la mayor cantidad de microestados posibles, lo que es tomado como sinónimo de desorden. Segun J.B. Jones, en el libro "Ingeniería Termodinámica" de 1997, un aumento en el desorden termodinámico o desorden molecular,aumenta la entropía, ya que siempre es una forma de que el sistema se mueva a su estado más probable. Por lo tanto, la entropía no es solo un concepto abstracto, sino una propiedad termodinámica que cuantifica la probabilidad de que un macroestado exista en función de las innumerables configuraciones moleculares (microestados) que lo componen.
+
+- Ejemplos de aplicación 
+En la ingeniería de máquinas térmicas hay una aplicación en diseño y análisis de motores, turbinas y centrales eléctricas ya que las máquinas térmicas convierten la energía térmica (calor) en trabajo útil y el aumento de la entropía durante el proceso representa la porción de la energía suministrada que se convierte en desorden (calor de desecho) y no puede convertirse en trabajo (energía utilizable).
+Otro ejemplo es en la expansión de los gases. Hay una aplicación en la liberación de gases a presión, como puede ser el vaciado de un tanque de almacenamiento ya que si se abre una válvula, el gas fluirá espontáneamente del área de alta concentración (un macroestado de bajo W) a un área más grande de baja concentración (un macroestado de alto W). El proceso es impulsado por la pura probabilidad, ya que el estado de desorden maximizado es el estado más probable. 
+
+
 ## Definición de Shannon (calidad de la información)
 La entropía, dentro del marco de la teoría de la información, mide el grado de imprevisibilidad o desorden inherente a una fuente de datos. Un valor de entropía más alto indica una mayor incertidumbre inicial, lo que a su vez significa que la observación de un resultado concreto de esa fuente proporciona, en promedio, una cantidad más significativa de conocimiento nuevo. Por ello, la entropía de Shannon se utiliza como una medida objetiva de la “calidad de la información” en muchos contextos científicos y de análisis de datos.
 
@@ -52,36 +66,20 @@ La fórmula:
 ## Definición de Von Neumann (entrelazamiento de la información)
 - Definición
 - Ejemplos de aplicación 
-
 ## Definición de Bekenstein-Hawking (principio holográfico)
-Esta definición surgió desde la idea de que los agujeros negros son cuerpos celestes que irradian cantidades inminentes de energía, por lo tanto, son altamente termodinámicos y entran a cumplir las leyes de la termodinámica. Así es como se creó la conjetura donde la entropía al ser parte de la segunda ley necesita ser consistente y afectar lo que existe dentro de los agujeros negros; la base principal para definir que era la entropía en estos cuerpos tuvo un inicio desde la unión entre la relatividad general, la entropía definida por Shannon y la física cuántica, donde se relacionan las unidades de información (bits) probables que tiene un agujero negro para capturar o no una partícula y el área del horizonte.
-
-Su nombre se debe al descubrimiento contemporáneo entre Jacob David Bekenstein y Stephen Hawking, cuando ambos concluyeron que “la entropía de un agujero negro es directamente proporcional al área de su horizonte de eventos” (Delgado J., 2024, p.13) con las siguientes formulas: 
-
-Bekenstein:            
-<img width="428" height="147" alt="imagen_2025-12-11_172958217" src="https://github.com/user-attachments/assets/7c69ac99-0143-426e-a7d6-0fd434fc7471" />
-
-Howking:
-<img width="274" height="139" alt="image" src="https://github.com/user-attachments/assets/3ebc1fda-8d50-4eba-800c-3fb50d13e0f9" />
-
-Su principal aplicación es por supuesto calcular la entropía que existe dentro de los 
+- Definición
+- Ejemplos de aplicación 
 # Segunda ley de la termodinámica
 - Definición
-- Ecuación    
+- Ecuación
 ## Entropía del universo
 ## Entropía del sistema
 ## Entropía del entorno
 
 # Referencias
-> Anónimo, (2020). ¿Qué son los agujeros negros y por qué es importante estudiarlos?. Periódico UNAL. Recuperado de:https://periodico.unal.edu.co/articulos/que-son-los-agujeros-negros-y-por-que-es-importante-estudiarlos/#:~:text=En%201915%20Albert%20Einstein%20planteó%20la%20teoría,de%20las%20partículas%20como%20lo%20hacemos%20hoy.
-
-> Boltzmann, L. (2015). On the relationship between the second law of the mechanical theory of heat and probability calculations. Entropy, 17(4). 1971–2009. (Trabajo original publicado en 1877). https://acortar.link/PXSYuJ
-
 > Clausius, R. (1879). The mechanical theory of heat (W. R. Browne, Trans.). London, Macmillan. (Trabajo original publicado en 1865).(pp. 213–214)        
 https://acortar.link/0inG9v
 
-> Delgado, J. C. (2024). Entropía Bekenstein-Hawking: una conexión entre la teoría de la información y la termodinámica. Recuperado de: https://repositorio.unal.edu.co/handle/unal/86367
-
-> Lopez, A.(2012). Análisis mutltifractal y modelación de la precipitación. Universidad autónoma de Querétaro. Recuperado de:file:///C:/Users/Daniela/Downloads/PDF%201%20repositorio%20(1).pdf
+> Boltzmann, L. (2015). On the relationship between the second law of the mechanical theory of heat and probability calculations. Entropy, 17(4). 1971–2009. (Trabajo original publicado en 1877). https://acortar.link/PXSYuJ
 
 > Shannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423. https://acortar.link/BF0EQ4

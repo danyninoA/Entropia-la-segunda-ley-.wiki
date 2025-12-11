@@ -41,6 +41,12 @@ En el campo de la simulación numérica de fluidos y otros sistemas físicos com
 
 Cuando se simulan fenómenos caóticos como turbulencia del aire, movimiento de fluidos en motores, mezcla de gases, formación de vórtices, entre otros, las simulaciones producen grandes cantidades de datos, los cuales no son todos de la misma calidad, lo cual abre paso a la incógnita: ¿Qué simulación presenta mejor la dinámica real del sistema?  
 
+2. ¿Cómo entra la entropía?
+
+La entropía de Shannon se puede calcular directamente a partir de: las velocidades locales del fluido, distribuciones de presión, vorticidad, energía turbulenta u otros parámetros físicos. Cada uno de estos parámetros puede considerarse como una "variable aleatoria" dentro de un conjunto de datos.
+ 
+La fórmula: 
+<img width="225" height="73" alt="image" src="https://github.com/user-attachments/assets/f38b994a-157b-4b85-8521-99d8f3086773" />
 
 - Referencias
 ## Definición de Von Neumann (entrelazamiento de la información)

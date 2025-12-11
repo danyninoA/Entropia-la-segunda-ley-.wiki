@@ -29,7 +29,7 @@ dispersión o distribución de energía
 
 La entropía, dentro del marco de la teoría de la información, mide el grado de imprevisibilidad o desorden inherente a una fuente de datos. Un valor de entropía más alto indica una mayor incertidumbre inicial, lo que a su vez significa que la observación de un resultado concreto de esa fuente proporciona, en promedio, una cantidad más significativa de conocimiento nuevo.
 
-- Definición
+Por ello, la entropía de Shannon se utiliza como una medida objetiva de la “calidad de la información” en muchos contextos científicos y de análisis de datos, porque permite evaluar cuánta incertidumbre se reduce y cuánta información útil se obtiene al conocer los datos.
 
 - Ejemplos de aplicación 
 - Referencias

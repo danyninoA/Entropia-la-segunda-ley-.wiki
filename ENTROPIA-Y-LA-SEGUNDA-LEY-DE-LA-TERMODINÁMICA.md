@@ -69,17 +69,21 @@ La fórmula:
 - Definición
 - Ejemplos de aplicación 
 
-## Definición de Bekenstein-Hawking (principio holográfico)
+## Definición de Bekenstein-Hawking 
 
 Esta definición surgió desde la idea de que los agujeros negros son cuerpos celestes que irradian cantidades inminentes de energía, por lo tanto, son altamente termodinámicos y entran a cumplir las leyes de la termodinámica. Así es como se creó la conjetura donde la entropía al ser parte de la segunda ley necesita ser consistente y afectar lo que existe dentro de los agujeros negros; la base principal para definir que era la entropía en estos cuerpos tuvo un inicio desde la unión entre la relatividad general, la entropía definida por Shannon y la física cuántica, donde se relacionan las unidades de información (bits) probables que tiene un agujero negro para capturar o no una partícula y el área del horizonte.
 
 Su nombre se debe al descubrimiento contemporáneo entre Jacob David Bekenstein y Stephen Hawking, cuando ambos concluyeron que “la entropía de un agujero negro es directamente proporcional al área de su horizonte de eventos” (Delgado J., 2024, p.13) con las siguientes formulas: 
+
 Bekenstein:
+
 <img width="428" height="147" alt="image" src="https://github.com/user-attachments/assets/88156939-91d3-46a9-96ad-17243689332d" />
 Hawking:
+
 <img width="274" height="139" alt="image" src="https://github.com/user-attachments/assets/e193a7b1-0d30-40fc-80c8-797e685f44b9" />
 
-Puede ser aplicada en la física cuántica para comprender una parte del comportamiento de los cuásares, como funciona la radiación de Howking con sus parejas partícula-antipartícula y la energía liberada, analizar la posibilidad de perdida de información que existe cuando los agujeros negros capturan partículas. Sin embargo, su mayor paradigma es ser una de las raíces más importantes para la mecánica cuántica moderna.
+Puede ser aplicada en la física cuántica para comprender una parte del comportamiento de los cuásares, como funciona la radiación de Howking con sus parejas partícula-antipartícula y la energía liberada, dar un comienzo al principio holográfico, analizar la posibilidad de perdida de información que existe cuando los agujeros negros capturan partículas. Sin embargo, su mayor paradigma es ser una de las raíces más importantes para la mecánica cuántica moderna.
+
 # Segunda ley de la termodinámica
 - Definición
 - Ecuación

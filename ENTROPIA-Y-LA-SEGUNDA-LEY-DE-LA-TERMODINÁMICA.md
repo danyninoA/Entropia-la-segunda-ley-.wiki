@@ -1,5 +1,3 @@
-# [Pequeña introducción al tema] 
-
 La entropía es un concepto fundamental en la física y la termodinámica que describe el grado de desorden o dispersión de la energía en un sistema. Desde su introducción en el siglo XIX, la idea de entropía ha evolucionado y se ha extendido a otras áreas del conocimiento, como la teoría de la información, la química, la estadística e incluso la computación.
 
 # Definiciones de Entropía

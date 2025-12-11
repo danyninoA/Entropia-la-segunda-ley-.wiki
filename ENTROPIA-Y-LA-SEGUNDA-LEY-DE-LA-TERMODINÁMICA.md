@@ -16,7 +16,7 @@ Palabras clave: segunda ley, espontaneidad, energía, evolución
 dispersión o distribución de energía
 - Ejemplos de aplicación 
 ## Definición estadística
-- Definición
+
 
 La comprensión de la entropía se puede tomar desde la termodinámica estadística, ya que esta la interpreta desde la relación que hay entre los estados que se pueden observar (macroestados) y las configuraciones internas (microestados). Esta relación consiste en que el macroestado es un estado de equilibrio macroscopico el cual puede ser observado, mientras que el microestado son aquellos estados moleculares microscopicos que son compatible con el macroestado. Por lo que a cada estado de equilibrio macroscópico corresponde un gran número de microestados.
 Esta hipotesis, dada por Boltzmann se convierte en una medida de cuántos microestados existen para un macroestado determinado debido a que un sistema en un macroestado que se relaciona con el número total de posibles microestados relevantes del sistema, esto se puede ver con la formula:
@@ -25,13 +25,16 @@ Esta hipotesis, dada por Boltzmann se convierte en una medida de cuántos microe
 
 Donde:
 KB es constante de Boltzmann
+
 ln es Logaritmo natural 
+
 W significa probabilidad o multiplicidad
 
 
 En la entropía el sistema siempre tenderá al estado que tenga la mayor cantidad de microestados posibles, lo que es tomado como sinónimo de desorden. Segun J.B. Jones, en el libro "Ingeniería Termodinámica" de 1997, un aumento en el desorden termodinámico o desorden molecular,aumenta la entropía, ya que siempre es una forma de que el sistema se mueva a su estado más probable. Por lo tanto, la entropía no es solo un concepto abstracto, sino una propiedad termodinámica que cuantifica la probabilidad de que un macroestado exista en función de las innumerables configuraciones moleculares (microestados) que lo componen.
 
 - Ejemplos de aplicación 
+
 En la ingeniería de máquinas térmicas hay una aplicación en diseño y análisis de motores, turbinas y centrales eléctricas ya que las máquinas térmicas convierten la energía térmica (calor) en trabajo útil y el aumento de la entropía durante el proceso representa la porción de la energía suministrada que se convierte en desorden (calor de desecho) y no puede convertirse en trabajo (energía utilizable).
 Otro ejemplo es en la expansión de los gases. Hay una aplicación en la liberación de gases a presión, como puede ser el vaciado de un tanque de almacenamiento ya que si se abre una válvula, el gas fluirá espontáneamente del área de alta concentración (un macroestado de bajo W) a un área más grande de baja concentración (un macroestado de alto W). El proceso es impulsado por la pura probabilidad, ya que el estado de desorden maximizado es el estado más probable. 
 

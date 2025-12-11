@@ -27,6 +27,9 @@ dispersión o distribución de energía
 - Referencias
 ## Definición del entrelazamiento de la información
 - Definición
+La entropía, dentro del marco de la teoría de la información, mide el grado de imprevisibilidad o desorden inherente a una fuente de datos. Un valor de entropía más alto indica una mayor incertidumbre inicial, lo que a su vez significa que la observación de un resultado concreto de esa fuente proporciona, en promedio, una cantidad más significativa de conocimiento nuevo.
+
+
 - Ejemplos de aplicación 
 - Referencias
 ## Definición  de la función termodinámica dimensional

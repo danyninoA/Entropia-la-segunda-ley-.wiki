@@ -23,11 +23,14 @@ Micro y macro estados
 - Ejemplos de aplicación 
 - Referencias
 ## Definición de Shannon (calidad de la información)
-La entropía, dentro del marco de la teoría de la información, mide el grado de imprevisibilidad o desorden inherente a una fuente de datos. Un valor de entropía más alto indica una mayor incertidumbre inicial, lo que a su vez significa que la observación de un resultado concreto de esa fuente proporciona, en promedio, una cantidad más significativa de conocimiento nuevo. 
+La entropía, dentro del marco de la teoría de la información, mide el grado de imprevisibilidad o desorden inherente a una fuente de datos. Un valor de entropía más alto indica una mayor incertidumbre inicial, lo que a su vez significa que la observación de un resultado concreto de esa fuente proporciona, en promedio, una cantidad más significativa de conocimiento nuevo. Por ello, la entropía de Shannon se utiliza como una medida objetiva de la “calidad de la información” en muchos contextos científicos y de análisis de datos.
 
-Por ello, la entropía de Shannon se utiliza como una medida objetiva de la “calidad de la información” en muchos contextos científicos y de análisis de datos, porque permite evaluar cuánta incertidumbre se reduce y cuánta información útil se obtiene al conocer los datos.
+Aunque Shannon definió originalmente la entropía para comunicación de datos, su fórmula se usa hoy para evaluar qué tan “valiosa” o “rica” es una fuente de información en términos de incertidumbre y contenido informativo
 
-calidad de la información
+_Shannon entropy_ cuantifica la incertidumbre media asociada con los posibles resultados de una variable aleatoria. Esta incertidumbre se interpreta como la cantidad de información que se puede obtener al conocer el resultado.
+
+
+
 - Ejemplos de aplicación 
 - Referencias
 ## Definición de Von Neumann (entrelazamiento de la información)

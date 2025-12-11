@@ -38,6 +38,7 @@ En el campo de la simulación numérica de fluidos y otros sistemas físicos com
 
 **Paso a paso:** 
 1. ¿Qué problema están resolviendo los investigadores?:
+
 Cuando se simulan fenómenos caóticos como turbulencia del aire, movimiento de fluidos en motores, mezcla de gases, formación de vórtices, entre otros, las simulaciones producen grandes cantidades de datos, los cuales no son todos de la misma calidad, lo cual abre paso a la incógnita: ¿Qué simulación presenta mejor la dinámica real del sistema?  
 
 

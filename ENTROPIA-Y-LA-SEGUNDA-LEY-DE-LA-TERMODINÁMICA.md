@@ -15,10 +15,19 @@ Palabras clave: segunda ley, espontaneidad, energía, evolución
 - Definición
 dispersión o distribución de energía
 - Ejemplos de aplicación 
+
 ## Definición estadística
 - Definición
-Micro y macro estados
+La comprensión de la entropía se puede tomar desde la termodinámica estadística, ya que esta la interpreta desde la relación que hay entre los estados que se pueden observar (macroestados) y las configuraciones internas (microestados). Esta relación consiste en que el macroestado es un estado de equilibrio macroscopico el cual puede ser observado, mientras que el microestado son aquellos estados moleculares microscopicos que son compatible con el macroestado. Por lo que a cada estado de equilibrio macroscópico corresponde un gran número de microestados
+Esta hipotesis, planteada por Boltzmann, se convierte en una medida de cuántos microestados existen para un macroestado determinado, esto porque la entropía de un sistema en un macroestado se relaciona con el número total de posibles microestados relevantes del sistema
+<img width="275" height="183" alt="boltzmann" src="https://github.com/user-attachments/assets/261c1790-8893-40ef-b017-29b055f2010b" />
+Donde W significa 'probabilidad' o multiplicidad.
+
+La clave de la entropía es que el sistema siempre tenderá al estado que tenga la mayor cantidad de microestados posibles, lo que es sinónimo de desorden. Segun (__________), en el libro (_________, pg) Un aumento en el desorden termodinámico o desorden molecular, aumenta la entropía, ya que siempre es una forma de que el sistema se mueva a su estado más probable. Es por esto que la entropía es la medida del desorden o la aleatoriedad molecular, por lo tanto la entropía no es solo un concepto abstracto, sino una propiedad termodinámica que cuantifica la probabilidad de que un macroestado exista en función de las innumerables configuraciones moleculares (microestados) que lo componen.
 - Ejemplos de aplicación 
+Esto es util para la ingeniería de máquinas térmicas, en el diseño y análisis de motores, turbinas y centrales elécticas, ya que las máquinas térmicas convierten la energía térmica (calor) en trabajo útil y el aumento de la entropía durante el proceso representa la porción de la energía suministrada que se convierte en desorden (calor de desecho) y no puede convertirse en trabajo (energía utilizable), por lo que siempre se busca minimizar la entropía para maximizar su eficiencia.
+En cuanto a la expansión de gases, el gas se expande porque la configuración molecular (microestado) de que las moléculas estén distribuidas por todo el volumen disponible tiene una multiplicidad (W) inmensamente mayor que la configuración confinada. El proceso es impulsado por la pura probabilidad, ya que el estado de desorden maximizado es el estado más probable.
+
 ## Definición de Shannon (calidad de la información)
 La entropía, dentro del marco de la teoría de la información, mide el grado de imprevisibilidad o desorden inherente a una fuente de datos. Un valor de entropía más alto indica una mayor incertidumbre inicial, lo que a su vez significa que la observación de un resultado concreto de esa fuente proporciona, en promedio, una cantidad más significativa de conocimiento nuevo. Por ello, la entropía de Shannon se utiliza como una medida objetiva de la “calidad de la información” en muchos contextos científicos y de análisis de datos.
 

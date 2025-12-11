@@ -6,6 +6,8 @@ Más adelante, Ludwig Boltzmann dio una interpretación estadística al concepto
 
 El concepto también trascendió a otras áreas. En 1948, Claude Shannon aplicó la idea de entropía a la teoría de la información, definiéndola como una medida de incertidumbre o sorpresa en un mensaje. En su artículo clásico, Shannon introduce la entropía como "una medida del contenido de información" basada en la probabilidad de cada símbolo (Shannon, 1948, p. 392).
 
+En conjunto, estas visiones nos permiten entender la entropía como una herramienta fundamental para describir la evolución de los sistemas físicos, la distribución de la energía y la información, y la dirección natural de los procesos que ocurren en el universo.
+
 Palabras clave: segunda ley, espontaneidad
 
 # Definiciones de Entropía

@@ -16,9 +16,12 @@ Palabras clave: segunda ley, espontaneidad, energía, evolución
 dispersión o distribución de energía
 - Ejemplos de aplicación 
 ## Definición estadística
-- Definición
-Micro y macro estados
-- Ejemplos de aplicación 
+La comprensión de la entropía se puede tomar desde la termodinámica estadística, ya que esta la interpreta desde la relación que hay entre los estados que se pueden observar (macroestados) y las configuraciones internas (microestados). Esta relación consiste en que el macroestado es un estado de equilibrio macroscopico el cual puede ser observado, mientras que el microestado son aquellos estados moleculares microscopicos que son compatible con el macroestado. Por lo que a cada estado de equilibrio macroscópico corresponde un gran número de microestados Esta hipotesis, planteada por Boltzmann, se convierte en una medida de cuántos microestados existen para un macroestado determinado, esto porque la entropía de un sistema en un macroestado se relaciona con el número total de posibles microestados relevantes del sistema
+boltzmann
+Donde W significa 'probabilidad' o multiplicidad.
+La clave de la entropía es que el sistema siempre tenderá al estado que tenga la mayor cantidad de microestados posibles, lo que es sinónimo de desorden. Segun (_), en el libro (, pg) Un aumento en el desorden termodinámico o desorden molecular, aumenta la entropía, ya que siempre es una forma de que el sistema se mueva a su estado más probable. Es por esto que la entropía es la medida del desorden o la aleatoriedad molecular, por lo tanto la entropía no es solo un concepto abstracto, sino una propiedad termodinámica que cuantifica la probabilidad de que un macroestado exista en función de las innumerables configuraciones moleculares (microestados) que lo componen.
+
+Ejemplos de aplicación Esto es util para la ingeniería de máquinas térmicas, en el diseño y análisis de motores, turbinas y centrales elécticas, ya que las máquinas térmicas convierten la energía térmica (calor) en trabajo útil y el aumento de la entropía durante el proceso representa la porción de la energía suministrada que se convierte en desorden (calor de desecho) y no puede convertirse en trabajo (energía utilizable), por lo que siempre se busca minimizar la entropía para maximizar su eficiencia. En cuanto a la expansión de gases, el gas se expande porque la configuración molecular (microestado) de que las moléculas estén distribuidas por todo el volumen disponible tiene una multiplicidad (W) inmensamente mayor que la configuración confinada. El proceso es impulsado por la pura probabilidad, ya que el estado de desorden maximizado es el estado más probable.
 ## Definición de Shannon (calidad de la información)
 La entropía, dentro del marco de la teoría de la información, mide el grado de imprevisibilidad o desorden inherente a una fuente de datos. Un valor de entropía más alto indica una mayor incertidumbre inicial, lo que a su vez significa que la observación de un resultado concreto de esa fuente proporciona, en promedio, una cantidad más significativa de conocimiento nuevo. Por ello, la entropía de Shannon se utiliza como una medida objetiva de la “calidad de la información” en muchos contextos científicos y de análisis de datos.
 
@@ -50,11 +53,18 @@ La fórmula:
 - Definición
 - Ejemplos de aplicación 
 ## Definición de Bekenstein-Hawking (principio holográfico)
-- Definición
+Esta definición surgió desde la idea de que los agujeros negros son cuerpos celestes que irradian cantidades inminentes de energía, por lo tanto, son altamente termodinámicos y entran a cumplir las leyes de la termodinámica. Así es como se creó la conjetura donde la entropía al ser parte de la segunda ley necesita ser consistente y afectar lo que existe dentro de los agujeros negros; la base principal para definir que era la entropía en estos cuerpos tuvo un inicio desde la unión entre la relatividad general, la entropía definida por Shannon y la física cuántica, donde se relacionan las unidades de información (bits) probables que tiene un agujero negro para capturar o no una partícula y el área del horizonte.
+Su nombre se debe al descubrimiento contemporáneo entre Jacob David Bekenstein y Stephen Hawking, cuando ambos concluyeron que “la entropía de un agujero negro es directamente proporcional al área de su horizonte de eventos” (Delgado J., 2024, p.13) con las siguientes formulas: 
+Bekenstein:            
+<img width="428" height="147" alt="imagen_2025-12-11_172958217" src="https://github.com/user-attachments/assets/7c69ac99-0143-426e-a7d6-0fd434fc7471" />
+Howking:
+<img width="274" height="139" alt="image" src="https://github.com/user-attachments/assets/3ebc1fda-8d50-4eba-800c-3fb50d13e0f9" />
+
+
 - Ejemplos de aplicación 
 # Segunda ley de la termodinámica
 - Definición
-- Ecuación
+- Ecuación    
 ## Entropía del universo
 ## Entropía del sistema
 ## Entropía del entorno

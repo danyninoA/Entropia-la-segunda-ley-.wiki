@@ -2,6 +2,8 @@ La entropía es un concepto fundamental en la física y la termodinámica que de
 
 El concepto fue introducido por Rudolf Clausius en el siglo XIX. En su obra The Mechanical Theory of Heat, Clausius describe la entropía como una magnitud asociada al "equivalente transformado" del calor, señalando que en un ciclo termodinámico la entropía total nunca disminuye (Clausius, 1879, pp. 213–214). Esta idea sentó las bases de la Segunda Ley de la Termodinámica.
 
+Más adelante, Ludwig Boltzmann dio una interpretación estadística al concepto. En su artículo de 1877, explica que la entropía está relacionada con la cantidad de microestados posibles de un sistema, lo que se expresa en su famosa fórmula 𝑆 = 𝑘*ln*𝑊 (Boltzmann, 1877/2015, p. 1973). Con esta idea, Boltzmann mostró que la entropía no solo trata sobre energía, sino sobre probabilidad.
+
 Palabras clave: segunda ley, espontaneidad
 
 # Definiciones de Entropía

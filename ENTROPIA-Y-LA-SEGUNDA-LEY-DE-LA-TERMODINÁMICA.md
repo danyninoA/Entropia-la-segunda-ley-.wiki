@@ -31,7 +31,9 @@ _Shannon entropy_ cuantifica la incertidumbre media asociada con los posibles re
 
 Para la muestra un botón, por eso:
 - Ejemplos de aplicación 
+
 **Entropía como indicador de calidad en datos de simulaciones físicas (flujo turbulento, dinámica de fluidos, etc.)**
+
 En el campo de la simulación numérica de fluidos y otros sistemas físicos complejos, se necesita evaluar qué tan bien una simulación representa el comportamiento real del sistema. Una manera moderna y objetiva de hacerlo consiste en aplicar entropía de Shannon a los datos generados.
 
 **Paso a paso:** 

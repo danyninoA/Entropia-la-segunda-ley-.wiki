@@ -29,9 +29,16 @@ Aunque Shannon definió originalmente la entropía para comunicación de datos, 
 
 _Shannon entropy_ cuantifica la incertidumbre media asociada con los posibles resultados de una variable aleatoria. Esta incertidumbre se interpreta como la cantidad de información que se puede obtener al conocer el resultado.
 
-
-
+Para la muestra un botón, por eso:
 - Ejemplos de aplicación 
+**Entropía como indicador de calidad en datos de simulaciones físicas (flujo turbulento, dinámica de fluidos, etc.)**
+En el campo de la simulación numérica de fluidos y otros sistemas físicos complejos, se necesita evaluar qué tan bien una simulación representa el comportamiento real del sistema. Una manera moderna y objetiva de hacerlo consiste en aplicar entropía de Shannon a los datos generados.
+
+**Paso a paso:** 
+1. ¿Qué problema están resolviendo los investigadores?:
+Cuando se simulan fenómenos caóticos como turbulencia del aire, movimiento de fluidos en motores, mezcla de gases, formación de vórtices, entre otros, las simulaciones producen grandes cantidades de datos, los cuales no son todos de la misma calidad, lo cual abre paso a la incógnita: ¿Qué simulación presenta mejor la dinámica real del sistema?  
+
+
 - Referencias
 ## Definición de Von Neumann (entrelazamiento de la información)
 - Definición

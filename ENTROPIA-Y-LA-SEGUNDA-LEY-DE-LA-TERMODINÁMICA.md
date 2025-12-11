@@ -41,10 +41,17 @@ Cuando se simulan fenómenos caóticos como turbulencia del aire, movimiento de 
 2. ¿Cómo entra la entropía?
 
 La entropía de Shannon se puede calcular directamente a partir de: las velocidades locales del fluido, distribuciones de presión, vorticidad, energía turbulenta u otros parámetros físicos. Cada uno de estos parámetros puede considerarse como una "variable aleatoria" dentro de un conjunto de datos.
-La fórmula: 
+
+La fórmula: se aplica a la distribución estadística de ese parámetro.
 
 
 ![Formuula](https://github.com/user-attachments/assets/d9ca2e39-0b2a-40bb-9e95-e10da2ef92d9)
+
+3. ¿Qué significa la entropía en ese contexto?
+
+
+
+
 
 
 

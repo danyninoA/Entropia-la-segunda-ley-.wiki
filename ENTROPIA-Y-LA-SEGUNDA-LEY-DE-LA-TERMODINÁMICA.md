@@ -79,7 +79,7 @@ Bekenstein:
 Hawking:
 <img width="274" height="139" alt="image" src="https://github.com/user-attachments/assets/e193a7b1-0d30-40fc-80c8-797e685f44b9" />
 
-- Ejemplos de aplicación 
+Puede ser aplicada en la física cuántica para comprender una parte del comportamiento de los cuásares, como funciona la radiación de Howking con sus parejas partícula-antipartícula y la energía liberada, analizar la posibilidad de perdida de información que existe cuando los agujeros negros capturan partículas. Sin embargo, su mayor paradigma es ser una de las raíces más importantes para la mecánica cuántica moderna.
 # Segunda ley de la termodinámica
 - Definición
 - Ecuación
@@ -88,9 +88,15 @@ Hawking:
 ## Entropía del entorno
 
 # Referencias
+> Anónimo, (2020). ¿Qué son los agujeros negros y por qué es importante estudiarlos?. Periódico UNAL. Recuperado de:https://periodico.unal.edu.co/articulos/que-son-los-agujeros-negros-y-por-que-es-importante-estudiarlos/#:~:text=En%201915%20Albert%20Einstein%20planteó%20la%20teoría,de%20las%20partículas%20como%20lo%20hacemos%20hoy.
+
+> Boltzmann, L. (2015). On the relationship between the second law of the mechanical theory of heat and probability calculations. Entropy, 17(4). 1971–2009. (Trabajo original publicado en 1877). https://acortar.link/PXSYuJ
+
 > Clausius, R. (1879). The mechanical theory of heat (W. R. Browne, Trans.). London, Macmillan. (Trabajo original publicado en 1865).(pp. 213–214)        
 https://acortar.link/0inG9v
 
-> Boltzmann, L. (2015). On the relationship between the second law of the mechanical theory of heat and probability calculations. Entropy, 17(4). 1971–2009. (Trabajo original publicado en 1877). https://acortar.link/PXSYuJ
+> Delgado, J. C. (2024). Entropía Bekenstein-Hawking: una conexión entre la teoría de la información y la termodinámica. Recuperado de: https://repositorio.unal.edu.co/handle/unal/86367
+
+> Lopez, A.(2012). Análisis mutltifractal y modelación de la precipitación. Universidad autónoma de Querétaro. Recuperado de:file:///C:/Users/Daniela/Downloads/PDF%201%20repositorio%20(1).pdf
 
 > Shannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423. https://acortar.link/BF0EQ4

@@ -41,3 +41,8 @@ dispersión o distribución de energía
 ## Entropía del entorno
 
 # Referencias
+Clausius, R. (1879). The mechanical theory of heat (W. R. Browne, Trans.). London, Macmillan. (Trabajo original publicado en 1865).(pp. 213–214)
+    https://acortar.link/0inG9v
+Boltzmann, L. (2015). On the relationship between the second law of the mechanical theory of heat and probability calculations. Entropy, 17(4).
+    1971–2009. (Trabajo original publicado en 1877). https://acortar.link/PXSYuJ
+Shannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423. https://acortar.link/BF0EQ4

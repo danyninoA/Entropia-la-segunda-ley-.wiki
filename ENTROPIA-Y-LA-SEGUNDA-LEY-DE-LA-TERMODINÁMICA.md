@@ -31,3 +31,5 @@ dispersión o distribución de energía
 ## Entropía del universo
 ## Entropía del sistema
 ## Entropía del entorno
+
+# Referencias

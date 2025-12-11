@@ -2,7 +2,7 @@ La entropía es un concepto fundamental en la física y la termodinámica que de
 
 El concepto fue introducido por Rudolf Clausius en el siglo XIX. En su obra The Mechanical Theory of Heat, Clausius describe la entropía como una magnitud asociada al "equivalente transformado" del calor, señalando que en un ciclo termodinámico la entropía total nunca disminuye (Clausius, 1879, pp. 213–214). Esta idea sentó las bases de la Segunda Ley de la Termodinámica.
 
-Más adelante, Ludwig Boltzmann dio una interpretación estadística al concepto. En su artículo de 1877, explica que la entropía está relacionada con la cantidad de microestados posibles de un sistema, lo que se expresa en su famosa fórmula 𝑆 = 𝑘*ln*𝑊 (Boltzmann, 1877/2015, p. 1973). Con esta idea, Boltzmann mostró que la entropía no solo trata sobre energía, sino sobre probabilidad.
+Más adelante, Ludwig Boltzmann dio una interpretación estadística al concepto. En su artículo de 1877, explica que la entropía está relacionada con la cantidad de microestados posibles de un sistema, lo que se expresa en su famosa fórmula 𝑆 = 𝑘*ln*𝑊 (Boltzmann, 1877/2015, p. 1973). Con esta idea, Boltzmann mostró que la entropía no solo trata sobre energía, sino también sobre probabilidad.
 
 El concepto también trascendió a otras áreas. En 1948, Claude Shannon aplicó la idea de entropía a la teoría de la información, definiéndola como una medida de incertidumbre o sorpresa en un mensaje. En su artículo clásico, Shannon introduce la entropía como "una medida del contenido de información" basada en la probabilidad de cada símbolo (Shannon, 1948, p. 392).
 

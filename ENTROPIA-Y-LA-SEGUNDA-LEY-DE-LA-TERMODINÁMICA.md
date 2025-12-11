@@ -78,6 +78,7 @@ Su nombre se debe al descubrimiento contemporáneo entre Jacob David Bekenstein 
 Bekenstein:
 
 <img width="428" height="147" alt="image" src="https://github.com/user-attachments/assets/88156939-91d3-46a9-96ad-17243689332d" />
+
 Hawking:
 
 <img width="274" height="139" alt="image" src="https://github.com/user-attachments/assets/e193a7b1-0d30-40fc-80c8-797e685f44b9" />

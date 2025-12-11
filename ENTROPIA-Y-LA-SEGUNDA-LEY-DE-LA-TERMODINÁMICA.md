@@ -8,7 +8,7 @@ El concepto también trascendió a otras áreas. En 1948, Claude Shannon aplicó
 
 En conjunto, estas visiones nos permiten entender la entropía como una herramienta fundamental para describir la evolución de los sistemas físicos, la distribución de la energía y la información, y la dirección natural de los procesos que ocurren en el universo.
 
-Palabras clave: segunda ley, espontaneidad
+Palabras clave: segunda ley, espontaneidad, energía, evolución
 
 # Definiciones de Entropía
 ## Definición histórica

@@ -12,10 +12,10 @@ Palabras clave: segunda ley, espontaneidad, energía, evolución
 
 # Definiciones de Entropía
 ## Definición histórica y termodinámica
-El físico Rudolf Clausius, en la década de 1850, introdujo por primera vez el término de "entropía", mientras estaba formulando su segunda ley de la termodinámica. Al ver que la energía en combustiones se perdía sin realizar trabajo aprovechable, definió a la entropía como una medida que abarca la cantidad de energía que no puede realizar algún trabajo útil en un proceso termodinámico. Es decir, una medida del desorden o dispersión de la energía en un sistema cerrado, la cual fluye espontáneamente de mayor a menor concentración. Clausius incluso postuló una fórmula para calcular la magnitud de la entropía:
-
-
+El físico Rudolf Clausius, en la década de 1850, introdujo por primera vez el término de "entropía", mientras estaba formulando su segunda ley de la termodinámica. Al ver que la energía en combustiones se perdía sin realizar trabajo aprovechable, definió a la entropía como una medida que abarca la cantidad de energía que no puede realizar algún trabajo útil en un proceso termodinámico. Es decir, una medida del desorden o dispersión de la energía en un sistema cerrado, la cual fluye espontáneamente de mayor a menor concentración. 
 Este concepto atrajo la atención de muchos otros científicos que dieron su propia definición a la entropía. La entropía se definió entonces termodinámicamente como una magnitud física que mide el desorden o la energía que no está disponible para realizar un trabajo útil en un sistema.
+
+<img width="169" height="94" alt="Captura" src="https://github.com/user-attachments/assets/c03849a2-d455-47c2-b966-85595e61f921" />
 
 - Ejemplos de aplicación 
 Un ejemplo cotidiano de esta definición sería la fusión o vaporización del agua, ya que la entropía aumenta porque el calor absorbido no se puede convertir en trabajo, y menos uno aprovechable.

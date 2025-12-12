@@ -84,6 +84,7 @@ Hawking:
 <img width="274" height="139" alt="image" src="https://github.com/user-attachments/assets/e193a7b1-0d30-40fc-80c8-797e685f44b9" />
 
 - Ejemplos de aplicación 
+
 Puede ser aplicada en la física cuántica para comprender una parte del comportamiento de los cuásares, como funciona la radiación de Howking con sus parejas partícula-antipartícula y la energía liberada, dar un comienzo al principio holográfico, analizar la posibilidad de perdida de información que existe cuando los agujeros negros capturan partículas. Sin embargo, su mayor paradigma es ser una de las raíces más importantes para la mecánica cuántica moderna.
 
 # Segunda ley de la termodinámica

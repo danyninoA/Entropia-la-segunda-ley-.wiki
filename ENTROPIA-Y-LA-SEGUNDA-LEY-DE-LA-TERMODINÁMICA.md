@@ -89,8 +89,37 @@ Se puede concluir que la entropía funciona como un indicador robusto de qué si
 
 
 ## Definición de Von Neumann (entrelazamiento de la información)
-- Definición
+
+En la teoría de la información suele abordarse como “entrelazamiento de la información” está estrechamente relacionado con el concepto matemático de información mutua, que es una medida de cuánta información se comparte entre dos partes de un sistema. Esta medida cuantifica la dependencia estadística entre variables o partes de un sistema y se usa tanto en contextos clásicos como cuánticos para describir cómo se correlacionan o entrelazan dos fuentes de información.
+
+En física cuántica y teoría matemática de la información, este concepto se generalizó gracias al trabajo de John von Neumann. Él extendió la definición clásica de la entropía de Shannon para sistemas cuánticos, introduciendo lo que hoy se conoce como entropía de **Von Neumann**:
+
+![repositoriio 4](https://github.com/user-attachments/assets/f05a6aef-2feb-42f8-b74a-770f7adc4250)
+
+Esta entropía cuantifica cuánta información o incertidumbre está contenida en un estado cuántico descrito por una matriz de densidad 𝜌. A partir de esta definición, surgen medidas cuánticas de correlación como:
+- Información mutua cuántica
+- Entropía condicional cuántica 
+- Entrelazamiento cuántico 
+
+En conclusión, dos partes de un sistema están **“entrelazadas informativamente”** cuando conocer una de ellas permite predecir o reducir la incertidumbre sobre la otra, ya sea en un sistema estadístico clásico o en un sistema cuántico.
+
 - Ejemplos de aplicación 
+
+1. Física cuántica y teoría del entrelazamiento 
+
+La entropía de von Neumann permite identificar cuándo dos partículas comparten un estado cuántico conjunto. Si la entropía del sistema total es menor que la suma de las entropías de cada parte, hay entrelazamiento cuántico, lo cual es esencial para: teleportación cuántica, computación cuántica, criptografía cuántica. 
+
+2. Redes neuronales y neurociencia 
+
+Un estudio reciente utilizó información mutua normalizada (NMI) para cuantificar la correlación estadística entre señales cerebrales registradas por espectroscopía funcional por infrarrojo cercano. Los investigadores analizaron la sincronía de actividad entre regiones cerebrales en adultos sanos y en niños con trastorno del espectro autista, y encontraron que los valores de NMI reflejaban diferencias claras entre los grupos, lo que indica que esta medida puede capturar cómo regiones distintas del cerebro comparten información en diferentes estados fisiológicos.
+
+Un aumento de la información mutua indica sincronía funcional, útil para estudiar toma de decisiones, percepción sensorial, enfermedades como epilepsia entre otras. 
+
+3. Información mutua para medir coexpresión directa entre genes
+
+En análisis de datos de expresión génica, la información mutua cuantifica la dependencia estadística entre dos genes sin limitarse a correlaciones lineales. Esto significa que, a diferencia del coeficiente de Pearson, la información mutua puede detectar relaciones no lineales complejas entre patrones de expresión, lo cual es muy útil cuando dos genes se regulan entre sí de maneras no simples. 
+
+Un ejemplo clásico de aplicación es construir redes de coexpresión donde cada par de genes está ligado si su información mutua excede un umbral determinado, interpretando así que los genes comparten información significativa sobre sus patrones de expresión.
 
 ## Definición de Bekenstein-Hawking 
 

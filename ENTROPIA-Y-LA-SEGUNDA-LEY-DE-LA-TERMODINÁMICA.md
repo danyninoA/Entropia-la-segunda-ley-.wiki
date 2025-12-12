@@ -18,8 +18,8 @@ dispersión o distribución de energía
 ## Definición estadística
 
 
-La comprensión de la entropía se puede tomar desde la termodinámica estadística, ya que esta la interpreta desde la relación que hay entre los estados que se pueden observar (macroestados) y las configuraciones internas (microestados). Esta relación consiste en que el macroestado es un estado de equilibrio macroscopico el cual puede ser observado, mientras que el microestado son aquellos estados moleculares microscopicos que son compatible con el macroestado. Por lo que a cada estado de equilibrio macroscópico corresponde un gran número de microestados.
-Esta hipotesis, dada por Boltzmann se convierte en una medida de cuántos microestados existen para un macroestado determinado debido a que un sistema en un macroestado que se relaciona con el número total de posibles microestados relevantes del sistema, esto se puede ver con la formula:
+La comprensión de la entropía se puede tomar desde la termodinámica estadística, ya que con esta hay una interpretación desde la relación que hay entre los estados que se pueden observar (macroestados) y las configuraciones internas (microestados). Esta relación consiste en que el macroestado es un estado de equilibrio macroscópico el cual puede ser observado, mientras que el microestado son aquellos estados moleculares microscópicos que son compatibles con el macroestado, por lo que a cada estado de equilibrio macroscópico corresponde un gran número de microestados.
+Esta hipótesis, dada por Boltzmann se convierte en una medida de cuántos microestados existen para un macroestado determinado debido a que un sistema en un macroestado que se relaciona con el número total de posibles microestados relevantes del sistema, esto se puede ver con la formula:
  
 <img width="275" height="183" alt="boltzmann" src="https://github.com/user-attachments/assets/4a6ccde7-d298-4dab-a5d4-8df6e9414cf6" />
 
@@ -28,10 +28,10 @@ KB es constante de Boltzmann
 
 ln es Logaritmo natural 
 
-W significa probabilidad o multiplicidad
+W es probabilidad o multiplicidad
 
 
-En la entropía el sistema siempre tenderá al estado que tenga la mayor cantidad de microestados posibles, lo que es tomado como sinónimo de desorden. Segun J.B. Jones, en el libro "Ingeniería Termodinámica" de 1997, un aumento en el desorden termodinámico o desorden molecular,aumenta la entropía, ya que siempre es una forma de que el sistema se mueva a su estado más probable. Por lo tanto, la entropía no es solo un concepto abstracto, sino una propiedad termodinámica que cuantifica la probabilidad de que un macroestado exista en función de las innumerables configuraciones moleculares (microestados) que lo componen.
+En la entropía, el sistema siempre tenderá al estado que tenga la mayor cantidad de microestados posibles, lo que es tomado como sinónimo de desorden. Segun J.B. Jones, en el libro "Ingeniería Termodinámica" de 1997, un aumento en el desorden termodinámico o desorden molecular, aumenta la entropía, ya que siempre es una forma de que el sistema se mueva a su estado más probable. Por lo tanto, la entropía no es solo un concepto abstracto, sino una propiedad termodinámica que cuantifica la probabilidad de que un macroestado exista en función de las innumerables configuraciones moleculares (microestados) que lo componen.
 
 - Ejemplos de aplicación 
 
@@ -98,6 +98,14 @@ La formula para poder conocer cual es ese cambia varia dependiendo del sistema q
 
 ## Entropía del universo
 ## Entropía del sistema
+
+La Entropía del sistema (J/K) es el cambio en la propiedad termodinámica que mide la dispersión de la energía interna de un sistema a una temperatura específica. En la termodinámica clásica, introducida por Clausius, el cambio de entropía se define en términos de calor y temperatura para un proceso reversible
+El cambio de entropía de un sistema es el cociente entre el calor reversible absorbido o liberado y la temperatura absoluta a la que ocurre la transferencia:
+
+<img width="143" height="71" alt="Sistema" src="https://github.com/user-attachments/assets/e13ea01d-2cb5-4cfa-8a0a-3717cf7bb9cc" />
+
+La entropía de sistema es una función de estado, lo que significa que el cambio de entropía depende únicamente de las condiciones iniciales y finales del sistema, no del camino que se haya seguido para pasar de un estado a otro. El cambio de entropía del sistema es un componente clave para determinar si un proceso físico o químico es espontáneo (es decir, si puede ocurrir sin intervención externa), aunque no es el único factor que lo define.
+
 ## Entropía del entorno
 
 # Referencias
@@ -110,8 +118,12 @@ https://acortar.link/0inG9v
 
 > Delgado, J. C. (2024). Entropía Bekenstein-Hawking: una conexión entre la teoría de la información y la termodinámica. Recuperado de: https://repositorio.unal.edu.co/handle/unal/86367
 
+> Jones, J. B. (1997). Ingeniería termodinámica. (Primera edición). PRENTICE-HALL HISPANOAMERICANA, S.A. 
+
 > Lopez, A.(2012). Análisis mutltifractal y modelación de la precipitación. Universidad autónoma de Querétaro. Recuperado de:file:///C:/Users/Daniela/Downloads/PDF%201%20repositorio%20(1).pdf
 
 > Shannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423. https://acortar.link/BF0EQ4
+
+> Smith, J. M., Van Ness, H. C., & Abbott, M. M. (2018). Introducción a la Termodinámica en Ingeniería Química (Octava edición). McGraw-Hill.
 
 > Universidad de concepción, (s.f.), CAPITULO 15. SEGUNDA LEY DE LA TERMODINAMICA Y ENTROPIA. Recuperado de : https://www2.udec.cl/~jinzunza/fisica/cap15.pdf

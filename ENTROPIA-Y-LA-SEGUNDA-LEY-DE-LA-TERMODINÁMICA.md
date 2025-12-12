@@ -149,6 +149,13 @@ La formula para poder conocer cual es ese cambia varia dependiendo del sistema q
 “Para calcular el cambio de entropía en un proceso finito, se debe reconocer que en el caso general T no es constante. Si dQ es el calor transferido cuando el sistema se encuentra a una temperatura T” (Universidad de concepción, s.f., p. 445)
 
 ## Entropía del universo
+
+El universo es un sistema aislado que por sí solo explica los diferentes procesos que pasan dentro de él, porque cuenta con varios sistemas aislados internos que tienen alrededores, sin embargo, el propio universo no cuenta con algún alrededor. Por eso la entropía del sistema no se calcula con la transferencia de energía ni el cambio de entropía, y esto se ve expresado en el libro _Thermodynamics: an engineering approach_ donde Çengel Y., et all, explican que al ser estos dos conceptos iguales, la transferencia es igual a cero y eso significa que “the entropy of an isolated system during a process always increases or, in the limiting case of a reversible process, remains constant”[la entropía de un sistema aislado durante un proceso siempre aumenta o en el caso límite de un proceso reversible, se mantiene constante] (2019, p.329). Lo cual describe el Principio de aumento de la entropía al ser el universo únicamente irreversible, por lo que cada vez será mayor. Y eso se muestra con la siguiente formula: 
+
+<img width="580" height="83" alt="image" src="https://github.com/user-attachments/assets/32fe629b-55c9-411c-8b92-e983fb78ba43" />
+
+Aun así una aclaración que realizan los autores del libro, es que no se deben confundir el cambio de la entropía con la entropía generada, puesto que la primera si puede tomar valores negativos.
+
 ## Entropía del sistema
 
 La Entropía del sistema (J/K) es el cambio en la propiedad termodinámica que mide la dispersión de la energía interna de un sistema a una temperatura específica. En la termodinámica clásica, introducida por Clausius, el cambio de entropía se define en términos de calor y temperatura para un proceso reversible
@@ -156,26 +163,50 @@ El cambio de entropía de un sistema es el cociente entre el calor reversible ab
 
 <img width="143" height="71" alt="Sistema" src="https://github.com/user-attachments/assets/e13ea01d-2cb5-4cfa-8a0a-3717cf7bb9cc" />
 
-La entropía de sistema es una función de estado, lo que significa que el cambio de entropía depende únicamente de las condiciones iniciales y finales del sistema, no del camino que se haya seguido para pasar de un estado a otro. El cambio de entropía del sistema es un componente clave para determinar si un proceso físico o químico es espontáneo (es decir, si puede ocurrir sin intervención externa), aunque no es el único factor que lo define.
+La entropía de sistema es una función de estado, lo que significa que el cambio de entropía depende únicamente de las condiciones iniciales y finales del sistema, no del camino que se haya seguido para pasar de un estado a otro. El cambio de entropía del sistema es un componente clave para determinar si un proceso físico o químico es espontáneo², aunque no es el único factor que lo define.
 
 ## Entropía del entorno
-La entropía del entorno es la medida del desorden que se dispersa en el ambiente adyacente a un sistema termodinámico. Esto es causado principalmente por el flujo de calor ejercido por o hacia el sistema (si un sistema libera calor, el entorno lo absorbe, lo que aumenta su desorden y por ende su entropía). Esta definición es fundamental en la segunda ley de la termodinámica, ya que hace parte de la entropía total del universo, donde dicha entropía total, tiende a aumentar en procesos espontáneos.
+La entropía del entorno es la medida del desorden que se dispersa en el ambiente adyacente a un sistema termodinámico. Esto es causado principalmente por el flujo de calor ejercido por o hacia el sistema³. Esta definición es fundamental en la segunda ley de la termodinámica, ya que hace parte de la entropía total del universo, donde dicha entropía total, tiende a aumentar en procesos espontáneos.
+
+# Notas finales
+
+¹ La entropía aumenta y las partículas buscan estar en su estado natural el cual usualmente es el más probable y aleatorio para acercarse al equilibrio. 
+
+²si puede ocurrir sin intervención externa
+
+³si un sistema libera calor, el entorno lo absorbe, lo que aumenta su desorden y por ende su entropía
+
 # Referencias
-> Anónimo, (2020). ¿Qué son los agujeros negros y por qué es importante estudiarlos?. Periódico UNAL. Recuperado de:https://periodico.unal.edu.co/articulos/que-son-los-agujeros-negros-y-por-que-es-importante-estudiarlos/#:~:text=En%201915%20Albert%20Einstein%20planteó%20la%20teoría,de%20las%20partículas%20como%20lo%20hacemos%20hoy.
+> Anónimo, (2020). ¿Qué son los agujeros negros y por qué es importante estudiarlos?. Periódico UNAL. Recuperado 
+                       de:https://periodico.unal.edu.co/articulos/que-son-los-agujeros-negros-y-por-que-es-importante-
+                       estudiarlos/#:~:text=En%201915%20Albert%20Einstein%20planteó%20la%20teoría,de%20las%20partículas%20como%20lo
+                       %20hacemos%20hoy.
 
 > Boltzmann, L. (2015). On the relationship between the second law of the mechanical theory of heat and probability calculations. Entropy, 17(4). 1971–2009. (Trabajo original publicado en 1877). https://acortar.link/PXSYuJ
+
+> Butte, A. J., & Kohane, I. S. (2000). Mutual information relevance networks: functional genomic clustering using pairwise entropy measurements. Pacific Symposium on Biocomputing. Pacific Symposium on Biocomputing, 418–429. https://doi.org/10.1142/9789814447331_0040
 
 > Clausius, R. (1879). The mechanical theory of heat (W. R. Browne, Trans.). London, Macmillan. (Trabajo original publicado en 1865).(pp. 213–214)        
 https://acortar.link/0inG9v
 
+> Çengel, Y.A., Boles, M.A., Kanoğlu, M.(2019). Thermodynamics: an engineering approach, ninth edition. New York, NY. Editorial McGraw-Hill Education. (p. 328-330).
+
 > Delgado, J. C. (2024). Entropía Bekenstein-Hawking: una conexión entre la teoría de la información y la termodinámica. Recuperado de: https://repositorio.unal.edu.co/handle/unal/86367
+
+> Engelmann, L., Ihme, M., Wlokas, I. et al. Towards the Suitability of Information Entropy as an LES Quality Indicator. Flow Turbulence Combust 108, 353–385 (2022). https://doi.org/10.1007/s10494-021-00277-8
 
 > Jones, J. B. (1997). Ingeniería termodinámica. (Primera edición). PRENTICE-HALL HISPANOAMERICANA, S.A. 
 
 > Lopez, A.(2012). Análisis mutltifractal y modelación de la precipitación. Universidad autónoma de Querétaro. Recuperado de:file:///C:/Users/Daniela/Downloads/PDF%201%20repositorio%20(1).pdf
 
+> Martín Blas, T., Serrano Fernandez, A., (s.f.). Termodinamica. Variación de entropía del universo. Recuperado de:https://www2.montes.upm.es/dptos/digfa/cfisica/termo2p/universo.html
+
+> Motlaghian, S. M., Belger, A., Bustillo, J. R., Ford, J. M., Iraji, A., Lim, K., Mathalon, D. H., Mueller, B. A., O'Leary, D., Pearlson, G., Potkin, S. G., Preda, A., van Erp, T. G. M., & Calhoun, V. D. (2022). Nonlinear functional network connectivity in resting functional magnetic resonance imaging data. Human brain mapping, 43(15), 4556–4566. https://doi.org/10.1002/hbm.25972
+
 > Shannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423. https://acortar.link/BF0EQ4
 
 > Smith, J. M., Van Ness, H. C., & Abbott, M. M. (2018). Introducción a la Termodinámica en Ingeniería Química (Octava edición). McGraw-Hill.
+
+> Sun, H., Lin, F., Wu, X., Zhang, T., & Li, J. (2023). Normalized mutual information of fNIRS signals as a measure for accessing typical and atypical brain activity. Journal of biophotonics, 16(6), e202200369. https://doi.org/10.1002/jbio.202200369
 
 > Universidad de concepción, (s.f.), CAPITULO 15. SEGUNDA LEY DE LA TERMODINAMICA Y ENTROPIA. Recuperado de : https://www2.udec.cl/~jinzunza/fisica/cap15.pdf

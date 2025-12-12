@@ -11,10 +11,15 @@ En conjunto, estas visiones nos permiten entender la entropía como una herramie
 Palabras clave: segunda ley, espontaneidad, energía, evolución
 
 # Definiciones de Entropía
-## Definición termodinámica 
-- Definición
-dispersión o distribución de energía
+## Definición histórica y termodinámica
+El físico Rudolf Clausius, en la década de 1850, introdujo por primera vez el término de "entropía", mientras estaba formulando su segunda ley de la termodinámica. Al ver que la energía en combustiones se perdía sin realizar trabajo aprovechable, definió a la entropía como una medida que abarca la cantidad de energía que no puede realizar algún trabajo útil en un proceso termodinámico. Es decir, una medida del desorden o dispersión de la energía en un sistema cerrado, la cual fluye espontáneamente de mayor a menor concentración. Clausius incluso postuló una fórmula para calcular la magnitud de la entropía:
+
+
+Este concepto atrajo la atención de muchos otros científicos que dieron su propia definición a la entropía. La entropía se definió entonces termodinámicamente como una magnitud física que mide el desorden o la energía que no está disponible para realizar un trabajo útil en un sistema.
+
 - Ejemplos de aplicación 
+Un ejemplo cotidiano de esta definición sería la fusión o vaporización del agua, ya que la entropía aumenta porque el calor absorbido no se puede convertir en trabajo, y menos uno aprovechable.
+
 ## Definición estadística
 
 
@@ -107,7 +112,7 @@ El cambio de entropía de un sistema es el cociente entre el calor reversible ab
 La entropía de sistema es una función de estado, lo que significa que el cambio de entropía depende únicamente de las condiciones iniciales y finales del sistema, no del camino que se haya seguido para pasar de un estado a otro. El cambio de entropía del sistema es un componente clave para determinar si un proceso físico o químico es espontáneo (es decir, si puede ocurrir sin intervención externa), aunque no es el único factor que lo define.
 
 ## Entropía del entorno
-
+La entropía del entorno es la medida del desorden que se dispersa en el ambiente adyacente a un sistema termodinámico. Esto es causado principalmente por el flujo de calor ejercido por o hacia el sistema (si un sistema libera calor, el entorno lo absorbe, lo que aumenta su desorden y por ende su entropía). Esta definición es fundamental en la segunda ley de la termodinámica, ya que hace parte de la entropía total del universo, donde dicha entropía total, tiende a aumentar en procesos espontáneos.
 # Referencias
 > Anónimo, (2020). ¿Qué son los agujeros negros y por qué es importante estudiarlos?. Periódico UNAL. Recuperado de:https://periodico.unal.edu.co/articulos/que-son-los-agujeros-negros-y-por-que-es-importante-estudiarlos/#:~:text=En%201915%20Albert%20Einstein%20planteó%20la%20teoría,de%20las%20partículas%20como%20lo%20hacemos%20hoy.
 

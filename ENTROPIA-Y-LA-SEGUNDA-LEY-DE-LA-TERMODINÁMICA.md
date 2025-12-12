@@ -86,8 +86,14 @@ Hawking:
 Puede ser aplicada en la física cuántica para comprender una parte del comportamiento de los cuásares, como funciona la radiación de Howking con sus parejas partícula-antipartícula y la energía liberada, dar un comienzo al principio holográfico, analizar la posibilidad de perdida de información que existe cuando los agujeros negros capturan partículas. Sin embargo, su mayor paradigma es ser una de las raíces más importantes para la mecánica cuántica moderna.
 
 # Segunda ley de la termodinámica
-- Definición
-- Ecuación
+La segunda ley de la termodinámica es aquella que condiciona la direccionalidad que tienen los procesos y su irreversibilidad. Dicta que aquellas reacciones regidas por el cambio positivo¹ de la entropía usualmente son espontaneas y solo tienen una dirección en la que pueden ocurrir de forma natural y sin alguna acción externa al sistema. La mayoría de las veces se denota con el ejemplo de que la temperatura entre dos objetos de energías diferentes siempre se distribuirá desde aquel que tenga mayor temperatura al que tenga menos y el sistema nunca podrá revertirse, puesto que esa situación seria antinatural. 
+
+La formula para poder conocer cual es ese cambia varia dependiendo del sistema que estemos usando, sin embargo, como función general y en casos reversibles se expresa con la siguiente ecuación diferencial: 
+
+<img width="400" height="131" alt="image" src="https://github.com/user-attachments/assets/f34b8b1e-e63c-49aa-8730-963ef677b575" />
+
+“Para calcular el cambio de entropía en un proceso finito, se debe reconocer que en el caso general T no es constante. Si dQ es el calor transferido cuando el sistema se encuentra a una temperatura T” (Universidad de concepción, s.f., p. 445)
+
 ## Entropía del universo
 ## Entropía del sistema
 ## Entropía del entorno

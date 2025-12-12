@@ -83,6 +83,7 @@ Hawking:
 
 <img width="274" height="139" alt="image" src="https://github.com/user-attachments/assets/e193a7b1-0d30-40fc-80c8-797e685f44b9" />
 
+- Ejemplos de aplicación 
 Puede ser aplicada en la física cuántica para comprender una parte del comportamiento de los cuásares, como funciona la radiación de Howking con sus parejas partícula-antipartícula y la energía liberada, dar un comienzo al principio holográfico, analizar la posibilidad de perdida de información que existe cuando los agujeros negros capturan partículas. Sin embargo, su mayor paradigma es ser una de las raíces más importantes para la mecánica cuántica moderna.
 
 # Segunda ley de la termodinámica
@@ -111,3 +112,5 @@ https://acortar.link/0inG9v
 > Lopez, A.(2012). Análisis mutltifractal y modelación de la precipitación. Universidad autónoma de Querétaro. Recuperado de:file:///C:/Users/Daniela/Downloads/PDF%201%20repositorio%20(1).pdf
 
 > Shannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423. https://acortar.link/BF0EQ4
+
+> Universidad de concepción, (s.f.), CAPITULO 15. SEGUNDA LEY DE LA TERMODINAMICA Y ENTROPIA. Recuperado de : https://www2.udec.cl/~jinzunza/fisica/cap15.pdf
